@@ -1,6 +1,6 @@
 # Live Poll on Stellar Testnet
 
-[![CI](https://github.com/rahul7686/LivePoll-Adv/actions/workflows/ci.yml/badge.svg)](https://github.com/rahul7686/LivePoll-Adv/actions/workflows/ci.yml)
+[![CI](https://github.com/mystic8340-ai/LIVEPOLL/actions/workflows/ci.yml/badge.svg)](https://github.com/mystic8340-ai/LIVEPOLL/actions/workflows/ci.yml)
 
 Advanced poll dApp built with Soroban smart contracts and a React frontend.
 The current public deployment stays compatible with the legacy poll contract,
@@ -9,7 +9,7 @@ minting flow, CI automation, and a mobile-ready production dashboard.
 
 ## Project Links
 
-- Live demo link: [live-poll-adv.vercel.app](https://live-poll-adv.vercel.app/)
+- Live demo link: [live-poll-adv.vercel.app](https://livepoll-eta.vercel.app/)
 - Demo video: [Google Drive recording](https://drive.google.com/file/d/1NtKd9PYUHQKNjKJxVoTd8Yk6lYySC2lR/view?usp=sharing)
 
 ## Advanced Submission Checklist
@@ -39,7 +39,7 @@ minting flow, CI automation, and a mobile-ready production dashboard.
 
 ## Current Public Deployment
 
-- Frontend URL: [live-poll-adv.vercel.app](https://live-poll-adv.vercel.app/)
+- Frontend URL: [live-poll-adv.vercel.app](https://livepoll-eta.vercel.app/)
 - Current frontend contract ID (legacy build): `CC43GCB3LMRLKQ6JFJCPNT2QJXVOK73Y5HWAF7RZAYIMRL322I7WIZ6L`
 - Legacy deploy transaction hash: `d7a8f8f378e8813c45db34e28e0721c11758c990564fe6864eb61753edfbf418`
 - Legacy verified read transaction hash: `3c9004799722dc8dc79781602aef11f4e987b843d9d185183f45a478826f49dc`
@@ -51,10 +51,13 @@ for the next frontend deployment.
 
 ## Screenshots
 ### Dasboard
-<img width="1895" height="909" alt="Screenshot 2026-04-30 121448" src="https://github.com/user-attachments/assets/e7316849-b698-465f-b0f1-4c6627adbe95" />
+<img width="1366" height="645" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/038e9f3f-5f4b-4371-978b-8009ce07f2b8" />
+
 
 ### Mobile View
-<img width="770" height="1600" alt="WhatsApp Image" src="https://github.com/user-attachments/assets/4e44285d-55a7-46da-a2ba-f5455036e595" />
+<<img width="540" height="1170" alt="WhatsApp Image 2026-04-30 at 5 34 27 PM" src="https://github.com/user-attachments/assets/4e160e03-2cd1-4fdb-afd1-16f530bb55e9" />
+ <img width="540" height="1170" alt="WhatsApp Image 2026-04-30 at 5 34 26 PM" src="https://github.com/user-attachments/assets/31eeca87-83be-4567-a625-8d0cfa02df8a" />
+/>
 
 ### CI/CD Pipeline
 <img width="1920" height="1020" alt="Screenshot 2026-04-30 092520" src="https://github.com/user-attachments/assets/dbbb36a5-44c7-4550-8a10-c6422eadcbba" />
