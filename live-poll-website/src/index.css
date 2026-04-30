@@ -1,23 +1,29 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Sora:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --text: #32424a;
-  --heading: #13232c;
-  --muted: #647780;
-  --page-bg: #f4f7f8;
-  --surface: #f9fbfb;
-  --surface-strong: #eef3f4;
-  --card-bg: rgba(255, 255, 255, 0.92);
-  --card-border: rgba(19, 35, 44, 0.1);
-  --border: rgba(19, 35, 44, 0.08);
-  --primary: #1f7a8c;
-  --button-muted: #dce9ed;
-  --pill-bg: rgba(31, 122, 140, 0.12);
-  --chip-bg: rgba(19, 35, 44, 0.06);
-  --code-bg: rgba(19, 35, 44, 0.06);
-  --sans: 'Manrope', 'Segoe UI', sans-serif;
-  --heading-font: 'Sora', 'Segoe UI', sans-serif;
-  --mono: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+  --text: #1f2933;
+  --heading: #090d12;
+  --muted: #69717d;
+  --page-bg: #0b0f14;
+  --surface: #fff8ea;
+  --surface-strong: #161d26;
+  --card-bg: #fffdf7;
+  --card-border: rgba(9, 13, 18, 0.16);
+  --border: rgba(255, 248, 234, 0.16);
+  --primary: #00a6c8;
+  --primary-strong: #007b93;
+  --accent: #ff4f8b;
+  --lime: #9ddf4a;
+  --warning: #f1b840;
+  --danger: #ff5d52;
+  --button-muted: #222c37;
+  --pill-bg: rgba(0, 166, 200, 0.14);
+  --chip-bg: rgba(255, 79, 139, 0.14);
+  --code-bg: rgba(9, 13, 18, 0.08);
+  --shadow: 10px 10px 0 rgba(9, 13, 18, 0.16);
+  --sans: 'Outfit', 'Segoe UI', sans-serif;
+  --heading-font: 'Archivo Black', 'Outfit', 'Segoe UI', sans-serif;
+  --mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
   font: 16px/1.5 var(--sans);
   color: var(--text);
   background: var(--page-bg);
@@ -37,7 +43,18 @@ html {
 
 body {
   margin: 0;
-  background: var(--page-bg);
+  background:
+    linear-gradient(rgba(255, 248, 234, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 248, 234, 0.045) 1px, transparent 1px),
+    radial-gradient(circle at 14% 10%, rgba(255, 79, 139, 0.22), transparent 26%),
+    radial-gradient(circle at 86% 4%, rgba(0, 166, 200, 0.24), transparent 28%),
+    #0b0f14;
+  background-size:
+    34px 34px,
+    34px 34px,
+    auto,
+    auto,
+    auto;
 }
 
 #root {
@@ -68,19 +85,19 @@ h3 {
 }
 
 h1 {
-  font-size: clamp(2.4rem, 5vw, 4.3rem);
-  line-height: 1.02;
-  margin: 14px 0 12px;
+  font-size: clamp(2.65rem, 6vw, 5.6rem);
+  line-height: 0.95;
+  margin: 16px 0 16px;
 }
 
 h2 {
-  font-size: 1.4rem;
-  line-height: 1.1;
+  font-size: 1.28rem;
+  line-height: 1.08;
 }
 
 h3 {
-  font-size: 1.15rem;
-  line-height: 1.2;
+  font-size: 1rem;
+  line-height: 1.18;
 }
 
 p {
@@ -94,11 +111,12 @@ code {
   max-width: 100%;
   padding: 4px 8px;
   overflow-wrap: anywhere;
-  border-radius: 6px;
+  border: 1px solid rgba(9, 13, 18, 0.12);
+  border-radius: 4px;
   background: var(--code-bg);
   color: var(--heading);
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 12px;
 }
 
 a {
