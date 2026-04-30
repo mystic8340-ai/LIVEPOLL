@@ -30,9 +30,9 @@ minting flow, CI automation, and a mobile-ready production dashboard.
 
 ## Architecture
 
-- `live-poll-contract/contracts/hello-world/`
+- `Backend/contracts/hello-world/`
   Primary poll contract. Keeps legacy `vote(option)` support while adding advanced `vote_for(voter, option)` with reward-token minting.
-- `live-poll-contract/contracts/poll-reward-token/`
+- `Backend/contracts/poll-reward-token/`
   Reward token contract. Handles balance tracking, total supply, and admin handoff to the poll contract.
 - `live-poll-website/`
   React + Vite frontend. Auto-detects advanced contract support, shows wallet-specific reward stats, and streams Soroban events.
@@ -70,7 +70,7 @@ for the next frontend deployment.
 ### Contract workspace
 
 ```powershell
-cd live-poll-contract
+cd Backend
 cargo test
 stellar contract build --manifest-path Cargo.toml --out-dir dist
 ```
@@ -131,7 +131,7 @@ Contract tests now cover both contracts:
 Frontend verification:
 
 ```powershell
-cd live-poll-contract
+cd Backend
 cargo test
 
 cd ../live-poll-website
@@ -174,10 +174,10 @@ cleanly while the public deployment catches up to the advanced contract pair.
 
 ## Key Files
 
-- Poll contract: [`live-poll-contract/contracts/hello-world/src/lib.rs`](./live-poll-contract/contracts/hello-world/src/lib.rs)
-- Poll contract tests: [`live-poll-contract/contracts/hello-world/src/test.rs`](./live-poll-contract/contracts/hello-world/src/test.rs)
-- Reward token contract: [`live-poll-contract/contracts/poll-reward-token/src/lib.rs`](./live-poll-contract/contracts/poll-reward-token/src/lib.rs)
-- Reward token tests: [`live-poll-contract/contracts/poll-reward-token/src/test.rs`](./live-poll-contract/contracts/poll-reward-token/src/test.rs)
+- Poll contract: [`Backend/contracts/hello-world/src/lib.rs`](./Backend/contracts/hello-world/src/lib.rs)
+- Poll contract tests: [`Backend/contracts/hello-world/src/test.rs`](./Backend/contracts/hello-world/src/test.rs)
+- Reward token contract: [`Backend/contracts/poll-reward-token/src/lib.rs`](./Backend/contracts/poll-reward-token/src/lib.rs)
+- Reward token tests: [`Backend/contracts/poll-reward-token/src/test.rs`](./Backend/contracts/poll-reward-token/src/test.rs)
 - Frontend app: [`live-poll-website/src/App.jsx`](./live-poll-website/src/App.jsx)
 - Frontend styles: [`live-poll-website/src/App.css`](./live-poll-website/src/App.css)
 - Frontend contract client helpers: [`live-poll-website/src/lib/pollClient.js`](./live-poll-website/src/lib/pollClient.js)
